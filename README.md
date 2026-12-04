@@ -1,5 +1,22 @@
 # FoxAPIs MCP server
 
+## Cursor
+
+One click, no key (the four free lookups): [Install foxapis-free in Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=foxapis-free&config=eyJ1cmwiOiJodHRwczovL2ZveGFwaXMuY29tL21jcC9mcmVlIn0%3D)
+
+If your browser or this page does not open the link, paste it into the address bar:
+
+```
+cursor://anysphere.cursor-deeplink/mcp/install?name=foxapis-free&config=eyJ1cmwiOiJodHRwczovL2ZveGFwaXMuY29tL21jcC9mcmVlIn0%3D
+```
+
+This repository is also a Cursor plugin ([.cursor-plugin/plugin.json](.cursor-plugin/plugin.json), [mcp.json](mcp.json), [rules/foxapis.mdc](rules/foxapis.mdc)) with two servers:
+
+- `foxapis-free`: `https://foxapis.com/mcp/free`, no key. Company ID (CIK) search, Form D filer search, state layoff notice search, and when a developer tool last shipped. Daily limits apply.
+- `foxapis`: `https://foxapis.com/mcp/data`, with your key in the plugin variable `FOXAPIS_API_KEY` (never write the key into a file). Layoff and Form D lists, vendor, nonprofit and federal contractor checks, and more public data tools.
+
+Get a key: https://foxapis.com/trial/?ref=cursor . Prices: https://foxapis.com/pricing . Answers carry the record's date and source link. Not for decisions about a person's credit, job or housing.
+
 A remote MCP server for company and people data: SEC Form D raises, layoff (WARN) notices, executive changes, vendor risk, ownership, work emails and person enrichment, plus four free tools that need no key (SEC CIK lookup, Form D search, WARN layoff search, still-shipping check).
 
 - Server URL: `https://foxapis.com/mcp` (streamable HTTP, no install, nothing to run locally)
